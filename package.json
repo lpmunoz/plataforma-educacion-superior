@@ -1,0 +1,29 @@
+{
+  "name": "plataforma-educacion-superior",
+  "version": "1.0.0",
+  "description": "## 1. Descripción del proyecto",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check application/ExamIngestFunction/index.mjs && node --check application/ExamProcessorFunction/index.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1183.0",
+    "@aws-sdk/client-sqs": "^3.1183.0",
+    "@aws-sdk/lib-dynamodb": "^3.1183.0"
+  },
+  "devDependencies": {
+    "aws-sdk-client-mock": "^4.1.0"
+  }
+}

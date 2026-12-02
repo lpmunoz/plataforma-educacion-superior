@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.zip
+backup-u3/
+coverage/
+.DS_Store
