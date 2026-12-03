@@ -12,9 +12,9 @@ export const handler = async (event) => {
     for (const record of event.Records) {
         try {
             const messageBody = JSON.parse(record.body);
-
+            
             const { studentId, examId, questionId, answer } = messageBody;
-
+            
             const putParams = {
                 TableName: TABLE_NAME,
                 Item: {
@@ -29,7 +29,7 @@ export const handler = async (event) => {
 
             await docClient.send(new PutCommand(putParams));
             console.log(`Respuesta guardada en DynamoDB para el estudiante: ${studentId}`);
-
+            
         } catch (error) {
             console.error(`Error procesando el mensaje ${record.messageId}:`, error);
             throw error;
